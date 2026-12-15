@@ -94,7 +94,7 @@ observability/
 | MemoryPressure | Memory > 90% for 3 min | Warning |
 | HighErrorRate | HTTP 5xx > 5% for 2 min | Critical |
 
-## GovCloud Compliance
+## designed with GovCloud-style controls
 
 - IAM role authentication for Lambda to Bedrock — no API keys
 - VPC-bound Lambda — no public internet exposure
