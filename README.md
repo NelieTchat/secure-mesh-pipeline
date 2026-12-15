@@ -159,6 +159,6 @@ Extends the platform with AI-powered incident response.
 | AWS Lambda | Orchestrates the 20-step AIOps incident response pipeline |
 | Amazon Bedrock | Claude analyzes alert context and returns remediation steps |
 | DynamoDB | Stores incident history and complete audit trail |
-| AWS KMS | Encrypts all data at rest — GovCloud compliance |
+| AWS KMS | ## GovCloud-Style Security Controls|
 
 See [observability/README.md](observability/README.md) for full Phase 2 documentation.

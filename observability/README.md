@@ -1,6 +1,6 @@
 # Phase 2 — Observability + AIOps
 
-AI-powered alert analysis and automated remediation on AWS (GovCloud-compatible).
+AI-powered alert analysis and automated remediation on AWS, designed with GovCloud-style controls.
 
 ## What This Layer Does
 
@@ -94,7 +94,7 @@ observability/
 | MemoryPressure | Memory > 90% for 3 min | Warning |
 | HighErrorRate | HTTP 5xx > 5% for 2 min | Critical |
 
-## designed with GovCloud-style controls
+## ## GovCloud-Style Security Controls
 
 - IAM role authentication for Lambda to Bedrock — no API keys
 - VPC-bound Lambda — no public internet exposure
